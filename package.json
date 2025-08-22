@@ -1,0 +1,9 @@
+{
+    "name": "com.osk.taskManager",
+    "version": "1.0.0",
+    "displayName": "OSK-TaskManager",
+    "description": "",
+    "author": "QuyLe", 
+    "unity": "2022.3",
+    "hideInEditor": false
+} 
